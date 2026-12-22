@@ -12,6 +12,12 @@
         <PackageLicenseExpression>MIT</PackageLicenseExpression>
         <Authors>Ricardo Tondello</Authors>
         <PackageIcon>rt.png</PackageIcon>
+        <PackageProjectUrl>https://github.com/ricardotondello/Functional.DiscriminatedUnion</PackageProjectUrl>
+        <PackageTags>discriminated-union;tagged-union;sum-type;union;oneof;functional;pattern-matching</PackageTags>
+
+        <!-- Ship the XML documentation so that IntelliSense shows it -->
+        <GenerateDocumentationFile>true</GenerateDocumentationFile>
+
         <RootNamespace>Functional.DiscriminatedUnion</RootNamespace>
         <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
         <!-- Enable symbols for debugging -->
