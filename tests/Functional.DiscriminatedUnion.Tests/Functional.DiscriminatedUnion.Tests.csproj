@@ -27,7 +27,7 @@
     </ItemGroup>
 
     <ItemGroup>
-      <ProjectReference Include="..\..\src\Functional.DiscriminatedUnion.csproj" />
+      <ProjectReference Include="..\..\src\Functional.DiscriminatedUnion\Functional.DiscriminatedUnion.csproj" />
     </ItemGroup>
 
 </Project>
