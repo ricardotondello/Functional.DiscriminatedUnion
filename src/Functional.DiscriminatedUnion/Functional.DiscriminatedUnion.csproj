@@ -3,7 +3,7 @@
     <PropertyGroup>
         <TargetFramework>netstandard2.1</TargetFramework>
         <Nullable>enable</Nullable>
-        <LangVersion>latest</LangVersion>
+        <LangVersion>14.0</LangVersion>
         <Copyright>Ricardo Tondello</Copyright>
         <Description>Functional.DiscriminatedUnion is a C# library that provides a lightweight implementation of discriminated unions, also known as tagged unions or sum types, for functional programming in C#.</Description>
         <RepositoryUrl>https://github.com/ricardotondello/Functional.DiscriminatedUnion</RepositoryUrl>
@@ -32,8 +32,8 @@
         <IncludeSource>true</IncludeSource>
     </PropertyGroup>
     <ItemGroup>
-        <None Include="..\docs\NuGet.md" Pack="true" PackagePath="\"/>
-        <None Include="..\LICENSE" Pack="true" PackagePath="LICENSE"/>
+        <None Include="..\..\docs\NuGet.md" Pack="true" PackagePath="\"/>
+        <None Include="..\..\LICENSE" Pack="true" PackagePath="LICENSE"/>
         <None Include="rt.png" Pack="true" PackagePath=""/>
     </ItemGroup>
     <ItemGroup>

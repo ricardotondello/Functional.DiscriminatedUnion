@@ -1,6 +1,6 @@
 <Solution>
   <Folder Name="/src/">
-    <Project Path="src/Functional.DiscriminatedUnion.csproj" />
+    <Project Path="src/Functional.DiscriminatedUnion/Functional.DiscriminatedUnion.csproj" />
   </Folder>
   <Folder Name="/tests/">
     <Project Path="tests/Functional.DiscriminatedUnion.Tests/Functional.DiscriminatedUnion.Tests.csproj" />
